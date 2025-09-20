@@ -18,6 +18,9 @@ accept "crossroads conscription"
 -------------------- xr accept --------------------
 accept "meats to orgrimmar"
 accept "raptor thieves"
+turnin "meats to orgrimmar"
+accept "disrupt the attacks"
+accept "supplies for the crossroads"
 turnin "crossroads conscription"
 accept "plainstrider menace"
 accept "the forgotten pools"
@@ -28,13 +31,23 @@ step(
     ".goto The Barrens,52.1,30.4",
     complete "plainstrider menace"
 )
+step(
+    "#sticky",
+    ".goto The Barrens,55.7,27.3",
+    accept "chen's empty keg"
+)
+step(
+    complete1wc "disrupt the attacks",
+    complete2 "disrupt the attacks",
+    complete3 "disrupt the attacks"
+)
 
 
 -------------------- xr turnin --------------------
 turnin "plainstrider menace"
 accept "the zhevra"
-turnin "meats to orgrimmar"
-accept "ride to orgrimmar"
+turnin "disrupt the attacks"
+accept "the disruption ends"
 accept(1492) --"wharfmaster dizzywig"
 accept "fungal spores"
 
@@ -53,8 +66,6 @@ step(
 )
 turnin "kolkar leaders"
 accept "verog the dervish"
-accept "disrupt the attacks"
-accept "supplies for the crossroads"
 turnin "the zhevra"
 accept "prowlers of the barrens"
 step(
@@ -66,26 +77,14 @@ step(
 -------------------- loop to ratchet --------------------
 step(
     "#sticky",
-    ".goto The Barrens,55.7,27.3",
-    autoobject "chen's empty keg",
-    collect(1, "chen's empty keg")
-)
-step(
-    "#label disrupt",
-    complete1 "disrupt the attacks",
-    complete2 "disrupt the attacks",
-    complete3 "disrupt the attacks"
-)
-step(
-    "#sticky",
-    accept "chen's empty keg"
-)
-step(
-    "#sticky",
     completewc "supplies for the crossroads"
 )
 step(
-    "#sticky",
+    complete1 "the disruption ends",
+    complete2 "the disruption ends",
+    complete3wc "the disruption ends"
+)
+step(
     ".goto The Barrens,59.6,34.4",
     complete "prowlers of the barrens"
 )
@@ -93,10 +92,11 @@ step(
 
 -------------------- ratchet accept --------------------
 turnin "chen's empty keg"
+accept "chen's empty keg"
 accept "raptor horns"
 accept "wanted: baron longshore"
 turnin "wharfmaster dizzywig"
-accept "miner's fortune"
+--accept "miner's fortune"
 accept "trouble at the docks"
 accept "samophlange"
 accept "southsea freebooters"
@@ -107,7 +107,7 @@ step(
 
 
 -------------------- crossroads turnin --------------------
-turnin "disrupt the attacks"
+turnin2 "the disruption ends"
 turnin "supplies for the crossroads"
 accept "lost in battle"
 turnin "the forgotten pools"
@@ -122,7 +122,12 @@ buy(60, "snapvine watermelon", "innkeeper boorand plainswind")
 step(
     "#sticky",
     ">>Finish raptor heads on the way to Boulder Lode Mine",
-    complete "raptor thieves"
+    complete "chen's empty keg"
+)
+step(
+    "#sticky",
+    ">>Finish Lion Tusks before doing samophlange",
+    complete1 "chen's empty keg"
 )
 complete1wc "echeyakee"
 turnin "samophlange"
@@ -140,19 +145,7 @@ completewc "ignition"
 turnin "ignition"
 accept "the escape" --the escape
 complete "the escape"
-step[[
-    #completewith ride
-    +If above 1900 when drop then don't go to org
-    +If above 4000 and still no drop then hearth
-]]
-completewc "miner's fortune"
-step(
-    "#label ride",
-    turnin "ride to orgrimmar"
-)
-accept "doras the wind rider master"
-turnin "doras the wind rider master"
-accept "return to the crossroads."
+--completewc "miner's fortune"
 step ".hs >>Hearth to the Crossroads"
 
 
@@ -160,7 +153,6 @@ step ".hs >>Hearth to the Crossroads"
 buy(40, "snapvine watermelon", "innkeeper boorand plainswind")
 turnin "raptor thieves"
 accept "stolen silver"
-turnin "return to the crossroads."
 turnin "echeyakee"
 accept "the angry scytheclaws"
 
@@ -180,8 +172,9 @@ step(
     complete1wc "southsea freebooters",
     complete2 "southsea freebooters"
 )
+complete1wc "stolen silver"
 step(
-    complete1wc "stolen silver",
+    "#sticky",
     complete "raptor horns"
 )
 step(
@@ -206,10 +199,21 @@ buy(10, "melon juice", "innkeeper boorand plainswind")
 -------------------- loop to ct --------------------
 step(
     "#sticky",
+    complete2 "chen's empty keg",
+    complete3 "chen's empty keg"
+)
+step(
+    "#sticky",
     collect(6, "soul shard")
 )
-completewc "trouble at the docks"
-turnin "verog the dervish"
+step(
+    completewc "trouble at the docks",
+    ".mob Hezrul Bloodmark"
+)
+step(
+    turnin "verog the dervish",
+    ".mob Hezrul Bloodmark"
+)
 accept "hezrul bloodmark"
 completewc "hezrul bloodmark"
 turnin "hezrul bloodmark"
@@ -221,7 +225,15 @@ step(
     complete "altered beings",
     complete "fungal spores"
 )
-completewc "lost in battle"
+step(
+    autonpc "beaten corpse",
+    complete "lost in battle",
+    ".skipgossip"
+)
+step(
+    "#sticky",
+    collect(1, "Hoof of Lakota'mani")
+)
 step(
     autonpc "Innkeeper Byula",
     ".home >>Set your hearth to Camp Taurajo"
@@ -239,8 +251,9 @@ turnin "southsea freebooters"
 turnin "wanted: baron longshore"
 accept "the missing shipment"
 turnin "trouble at the docks"
-turnin "miner's fortune"
+--turnin "miner's fortune"
 turnin "the missing shipment"
+turnin "chen's empty keg"
 turnin "raptor horns"
 step(
     collect(1, "fresh zhevra carcass"),
@@ -257,3 +270,4 @@ step(
     autonpc "Devrak",
     ".fly Orgrimmar"
 )
+accept "lakota'mani"

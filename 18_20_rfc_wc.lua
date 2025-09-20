@@ -26,35 +26,29 @@ step(
 
 
 -------------------- final quests & WC --------------------
+turnin "lakota'mani"
 turnin "ishamuhale"
 accept "enraged thunder lizards"
+step[[
+    #sticky
+    .xp 19+2700
+]]
 step(
-    "#sticky",
-    collect(1, "Hoof of Lakota'mani")
-)
-step(
-    ".goto The Barrens,44.2,45.6",
+    ".goto The Barrens,49.3,60.2",
+    accept "owatanka",
     complete "enraged thunder lizards"
 )
-step ".xp 19+900"
+turnin "enraged thunder lizards"
+accept "cry of the thunderhawk"
+complete "cry of the thunderhawk"
+turnin2 "cry of the thunderhawk"
+turnin "owatanka"
 step(
-    ".goto The Barrens,44.2,45.6",
-    "+Log out here and do a website unstuck - check this when inside WC"
+    autonpc "Omusa Thunderhorn",
+    ".fly Crossroads >>Fly to the Wailing Caverns"
 )
 step[[
-    .zone The Barrens >>Kill lady Anacondra and Kresh, then hearth to Camp Taurajo
+    +Kill lady Anacondra and Kresh
     .mob Lady Anacondra
     .mob Kresh
 ]]
-turnin "enraged thunder lizards"
-accept "cry of the thunderhawk"
-step(
-    ".goto The Barrens,44.8,62.1",
-    accept "owatanka",
-    accept "lakota'mani",
-    complete "cry of the thunderhawk"
-)
-step ".xp 20-4700"
-turnin2 "cry of the thunderhawk"
-turnin "lakota'mani"
-turnin "owatanka"

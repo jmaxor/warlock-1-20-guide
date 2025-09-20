@@ -992,6 +992,17 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 --Raptor Thieves
 step
+    .goto The Barrens,51.5,30.34
+    .target Devrak
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Devrak|r
+    .turnin 6365 --Meats to Orgrimmar
+step
+    .goto The Barrens,51.5,30.87
+    .target Thork
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
+    .accept 871 --Disrupt the Attacks
+    .accept 5041 --Supplies for the Crossroads
+step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -1009,17 +1020,31 @@ step
     .mob Ornery Plainstrider
     .mob Fleeting Plainstrider
 step
+    #sticky
+    .goto The Barrens,55.7,27.3
+    .collect 4926,1 --Chen's Empty Keg
+    .use 4926 --Chen's Empty Keg
+    .accept 819 --Chen's Empty Keg
+step
+    .complete 871,1 --Disrupt the Attacks
+    .mob Razormane Water Seeker
+    .goto The Barrens,54.8,26.15
+    .complete 871,2 --Disrupt the Attacks
+    .mob Razormane Thornweaver
+    .complete 871,3 --Disrupt the Attacks
+    .mob Razormane Hunter
+step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .turnin 844 --Plainstrider Menace
     .accept 845 --The Zhevra
 step
-    .goto The Barrens,51.5,30.34
-    .target Devrak
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Devrak|r
-    .turnin 6365 --Meats to Orgrimmar
-    .accept 6384 --Ride to Orgrimmar
+    .goto The Barrens,51.5,30.87
+    .target Thork
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
+    .turnin 871 --Disrupt the Attacks
+    .accept 872 --The Disruption Ends
 step
     .goto The Barrens,51.44,30.15
     .target Apothecary Helbrim
@@ -1053,12 +1078,6 @@ step
     .turnin 850 --Kolkar Leaders
     .accept 851 --Verog the Dervish
 step
-    .goto The Barrens,51.5,30.87
-    .target Thork
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
-    .accept 871 --Disrupt the Attacks
-    .accept 5041 --Supplies for the Crossroads
-step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -1073,29 +1092,17 @@ step
     .home >>Set your hearth to the crossroads
 step
     #sticky
-    .goto The Barrens,55.7,27.3
-    .goto The Barrens,49.83,29.61
-    >>|Tinterface/cursor/interact.blp:20|tClick on the |cRXP_LOOT_Chen's Empty Keg|r object
-    .collect 4926,1 --Chen's Empty Keg
-step
-    #label disrupt
-    .complete 871,1 --Disrupt the Attacks
-    .mob Razormane Water Seeker
-    .complete 871,2 --Disrupt the Attacks
-    .mob Razormane Thornweaver
-    .complete 871,3 --Disrupt the Attacks
-    .mob Razormane Hunter
-step
-    #sticky
-    .collect 4926,1 --Chen's Empty Keg
-    .use 4926 --Chen's Empty Keg
-    .accept 819 --Chen's Empty Keg
-step
-    #sticky
     .complete 5041,1 --Supplies for the Crossroads
     .goto The Barrens,58.96,25.78
 step
-    #sticky
+    .complete 872,1 --The Disruption Ends
+    .mob Razormane Geomancer
+    .complete 872,2 --The Disruption Ends
+    .mob Razormane Defender
+    .complete 872,3 --The Disruption Ends
+    .mob Kreenig Snarlsnout
+    .goto The Barrens,58.52,27.04
+step
     .goto The Barrens,59.6,34.4
     .complete 903,1 --Prowlers of the Barrens
     .mob Savannah Prowler
@@ -1104,6 +1111,7 @@ step
     .target Brewmaster Drohn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brewmaster Drohn|r
     .turnin 819 --Chen's Empty Keg
+    .accept 821 --Chen's Empty Keg
 step
     .goto The Barrens,62.37,37.62
     .target Mebok Mizzyrix
@@ -1118,7 +1126,6 @@ step
     .target Wharfmaster Dizzywig
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
     .turnin 1492 --Wharfmaster Dizzywig
-    .accept 896 --Miner's Fortune
 step
     .goto The Barrens,63.09,37.61
     .target Crane Operator Bigglefuzz
@@ -1143,7 +1150,7 @@ step
     .goto The Barrens,51.5,30.87
     .target Thork
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
-    .turnin 871 --Disrupt the Attacks
+    .turnin 872,2 --The Disruption Ends
     .turnin 5041 --Supplies for the Crossroads
 step
     .goto The Barrens,51.95,31.58
@@ -1173,12 +1180,25 @@ step
 step
     #sticky
     >>Finish raptor heads on the way to Boulder Lode Mine
-    .complete 869,1 --Raptor Thieves
-    .mob Sunscale Lashtail
-    .mob Sunscale Screecher
-    .mob Sunscale Scytheclaw
-    .mob Ishamuhale
-    .mob Takk the Leaper
+    .complete 821,1 --Chen's Empty Keg
+    .mob Savannah Patriarch
+    .mob Savannah Highmane
+    .mob Savannah Huntress
+    .mob Savannah Matriarch
+    .mob Savannah Prowler
+    .mob Humar the Pridelord
+    .mob Dishu
+step
+    #sticky
+    >>Finish Lion Tusks before doing samophlange
+    .complete 821,1 --Chen's Empty Keg
+    .mob Savannah Patriarch
+    .mob Savannah Highmane
+    .mob Savannah Huntress
+    .mob Savannah Matriarch
+    .mob Savannah Prowler
+    .mob Humar the Pridelord
+    .mob Dishu
 step
     .complete 881,1 --Echeyakee
     .mob Echeyakee
@@ -1229,33 +1249,6 @@ step
 step
     .complete 863,1 --The Escape
 step
-    #completewith ride
-    +If above 1900 when drop then don't go to org
-    +If above 4000 and still no drop then hearth
-step
-    .complete 896,1 --Miner's Fortune
-    .mob Venture Co. Enforcer
-    .mob Venture Co. Overseer
-    .mob Boss Copperplug
-    .goto The Barrens,60.82,3.99
-step
-    #label ride
-    .goto Orgrimmar,54.1,68.41
-    .target Innkeeper Gryshka
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .turnin 6384 --Ride to Orgrimmar
-step
-    .goto Orgrimmar,54.1,68.41
-    .target Innkeeper Gryshka
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 6385 --Doras the Wind Rider Master
-step
-    .goto Orgrimmar,45.12,63.89
-    .target Doras
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Doras|r
-    .turnin 6385 --Doras the Wind Rider Master
-    .accept 6386 --Return to the Crossroads.
-step
     .hs >>Hearth to the Crossroads
 step
     .goto The Barrens,51.99,29.89
@@ -1269,11 +1262,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
     .turnin 869 --Raptor Thieves
     .accept 3281 --Stolen Silver
-step
-    .goto The Barrens,52.62,29.84
-    .target Zargh
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Zargh|r
-    .turnin 6386 --Return to the Crossroads.
 step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
@@ -1304,6 +1292,8 @@ step
 step
     .complete 3281,1 --Stolen Silver
     .goto The Barrens,58.04,53.87
+step
+    #sticky
     .complete 865,1 --Raptor Horns
     .mob Sunscale Scytheclaw
     .mob Ishamuhale
@@ -1347,16 +1337,33 @@ step
     .buy 1205,10
 step
     #sticky
+    .complete 821,2 --Chen's Empty Keg
+    .mob Greater Plainstrider
+    .mob Ornery Plainstrider
+    .mob Fleeting Plainstrider
+    .complete 821,3 --Chen's Empty Keg
+    .mob Stormhide
+    .mob Thunderhead
+    .mob Stormsnout
+    .mob Owatanka
+step
+    #sticky
     .collect 6265,6 --Soul Shard
 step
     .complete 959,1 --Trouble at the Docks
     .mob Mad Magglish
     .goto The Barrens,45.69,33.62
+    .mob Hezrul Bloodmark
 step
     .goto The Barrens,45.34,28.41
     .target Regthar Deathgate
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Regthar Deathgate|r
     .turnin 851 --Verog the Dervish
+    .mob Hezrul Bloodmark
+step
+    .goto The Barrens,45.34,28.41
+    .target Regthar Deathgate
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Regthar Deathgate|r
     .accept 852 --Hezrul Bloodmark
 step
     .complete 852,1 --Hezrul Bloodmark
@@ -1381,9 +1388,15 @@ step
     .mob Oasis Snapjaw
     .complete 848,1 --Fungal Spores
 step
+    .goto The Barrens,49.33,50.32
+    .target Beaten Corpse
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Beaten Corpse|r
     .complete 4921,1 --Lost in Battle
     .mob Beaten Corpse
-    .goto The Barrens,49.33,50.32
+    .skipgossip
+step
+    #sticky
+    .collect 5099,1 --Hoof of Lakota'mani
 step
     .goto The Barrens,45.58,59.04
     .target Innkeeper Byula
@@ -1416,8 +1429,12 @@ step
     .goto The Barrens,63.35,38.45
     .target Wharfmaster Dizzywig
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .turnin 896 --Miner's Fortune
     .turnin 890 --The Missing Shipment
+step
+    .goto The Barrens,62.26,38.39
+    .target Brewmaster Drohn
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brewmaster Drohn|r
+    .turnin 821 --Chen's Empty Keg
 step
     .goto The Barrens,62.37,37.62
     .target Mebok Mizzyrix
@@ -1449,6 +1466,10 @@ step
     .target Devrak
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Devrak|r
     .fly Orgrimmar
+step
+    .collect 5099,1 --Hoof of Lakota'mani
+    .use 5099 --Hoof of Lakota'mani
+    .accept 883 --Lakota'mani
 ]])
 
 RXPGuides.RegisterGuide("Fshy's 1-20 Warlock",[[
@@ -1507,26 +1528,21 @@ step
     .goto The Barrens,44.86,59.14
     .target Jorn Skyseer
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .turnin 883 --Lakota'mani
     .turnin 882 --Ishamuhale
     .accept 907 --Enraged Thunder Lizards
 step
     #sticky
-    .collect 5099,1 --Hoof of Lakota'mani
+    .xp 19+2700
 step
-    .goto The Barrens,44.2,45.6
+    .goto The Barrens,49.3,60.2
+    .collect 5102,1 --Owatanka's Tailspike
+    .use 5102 --Owatanka's Tailspike
+    .accept 884 --Owatanka
     .complete 907,1 --Enraged Thunder Lizards
     .mob Stormhide
     .mob Thunderhead
     .mob Stormsnout
-step
-    .xp 19+900
-step
-    .goto The Barrens,44.2,45.6
-    +Log out here and do a website unstuck - check this when inside WC
-step
-    .zone The Barrens >>Kill lady Anacondra and Kresh, then hearth to Camp Taurajo
-    .mob Lady Anacondra
-    .mob Kresh
 step
     .goto The Barrens,44.86,59.14
     .target Jorn Skyseer
@@ -1534,26 +1550,25 @@ step
     .turnin 907 --Enraged Thunder Lizards
     .accept 913 --Cry of the Thunderhawk
 step
-    .goto The Barrens,44.8,62.1
-    .collect 5102,1 --Owatanka's Tailspike
-    .use 5102 --Owatanka's Tailspike
-    .accept 884 --Owatanka
-    .collect 5099,1 --Hoof of Lakota'mani
-    .use 5099 --Hoof of Lakota'mani
-    .accept 883 --Lakota'mani
     .complete 913,1 --Cry of the Thunderhawk
     .mob Thunderhawk Hatchling
     .mob Greater Thunderhawk
     .mob Thunderhawk Cloudscraper
 step
-    .xp 20-4700
-step
     .goto The Barrens,44.86,59.14
     .target Jorn Skyseer
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jorn Skyseer|r
     .turnin 913,2 --Cry of the Thunderhawk
-    .turnin 883 --Lakota'mani
     .turnin 884 --Owatanka
+step
+    .goto The Barrens,44.45,59.15
+    .target Omusa Thunderhorn
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Omusa Thunderhorn|r
+    .fly Crossroads >>Fly to the Wailing Caverns
+step
+    +Kill lady Anacondra and Kresh
+    .mob Lady Anacondra
+    .mob Kresh
 ]])
 
 
