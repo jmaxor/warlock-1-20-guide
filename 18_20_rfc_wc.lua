@@ -1,13 +1,11 @@
 -------------------- org turnins --------------------
 buy(1, "gloom wand", "katis")
-turnin "gan'rul's summons"
 train("curse of agony", "grol'dar", 2)
 train("life tap", "grol'dar", 2)
 train("curse of weakness", "grol'dar", 2)
 train("shadow bolt", "grol'dar", 3)
 buy(1, "grimoire of firebolt (rank 3)", "kurgul")
 buy(20, "spongy morel", "kor'jus")
-turnin "neeru fireblade"
 
 
 -------------------- RFC --------------------

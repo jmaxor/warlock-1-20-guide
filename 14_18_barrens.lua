@@ -1,8 +1,36 @@
-accept "gan'rul's summons"
-train("corruption", "Dhugru Gorelust", 2)
-train("drain life", "Dhugru Gorelust")
-buy(1, "Grimoire of fire shield (Rank 1)", "kitha")
-buy(1, "Grimoire of Blood Pact (Rank 2)", "kitha")
+accept "conscript of the horde"
+turnin "conscript of the horde"
+accept "crossroads conscription"
+step[[
+    #sticky
+    .xp 14-2180 >>Grind to 2180 xp from 14 on the way to XR
+]]
+
+
+-------------------- xr accept --------------------
+accept "meats to orgrimmar"
+accept "raptor thieves"
+accept "disrupt the attacks"
+accept "supplies for the crossroads"
+turnin "crossroads conscription"
+accept "plainstrider menace"
+accept "the forgotten pools"
+turnin "meats to orgrimmar"
+accept "ride to orgrimmar"
+
+
+-------------------- org trip --------------------
+step(
+    autonpc "Devrak",
+    ".fly Orgrimmar"
+)
+turnin "ride to orgrimmar"
+accept "doras the wind rider master"
+turnin "neeru fireblade"
+train("corruption", "mirket", 2)
+train("drain life", "mirket")
+buy(1, "Grimoire of fire shield (Rank 1)", "kurgul")
+buy(1, "Grimoire of Blood Pact (Rank 2)", "kurgul")
 step[[
     #sticky
     .use 16326
@@ -10,20 +38,12 @@ step[[
     .use 16322
     .train 20318 >>Train [Blood Pact (Rank 2)]
 ]]
-accept "conscript of the horde"
-turnin "conscript of the horde"
-accept "crossroads conscription"
-
-
--------------------- xr accept --------------------
-accept "meats to orgrimmar"
-accept "raptor thieves"
-turnin "meats to orgrimmar"
-accept "disrupt the attacks"
-accept "supplies for the crossroads"
-turnin "crossroads conscription"
-accept "plainstrider menace"
-accept "the forgotten pools"
+turnin "doras the wind rider master"
+accept "return to the crossroads."
+step(
+    autonpc "doras",
+    ".fly Crossroads"
+)
 
 
 -------------------- xr loop --------------------
@@ -31,23 +51,11 @@ step(
     ".goto The Barrens,52.1,30.4",
     complete "plainstrider menace"
 )
-step(
-    "#sticky",
-    ".goto The Barrens,55.7,27.3",
-    accept "chen's empty keg"
-)
-step(
-    complete1wc "disrupt the attacks",
-    complete2 "disrupt the attacks",
-    complete3 "disrupt the attacks"
-)
 
 
 -------------------- xr turnin --------------------
 turnin "plainstrider menace"
 accept "the zhevra"
-turnin "disrupt the attacks"
-accept "the disruption ends"
 accept(1492) --"wharfmaster dizzywig"
 accept "fungal spores"
 
@@ -72,18 +80,21 @@ step(
     buy(40, "snapvine watermelon", "innkeeper boorand plainswind"),
     ".home >>Set your hearth to the crossroads"
 )
+turnin "return to the crossroads."
 
 
 -------------------- loop to ratchet --------------------
 step(
     "#sticky",
-    completewc "supplies for the crossroads"
+    ".goto The Barrens,55.7,27.3",
+    accept "chen's empty keg"
 )
 step(
-    complete1 "the disruption ends",
-    complete2 "the disruption ends",
-    complete3wc "the disruption ends"
+    complete1wc "disrupt the attacks",
+    complete2 "disrupt the attacks",
+    complete3 "disrupt the attacks"
 )
+completewc "supplies for the crossroads"
 step(
     ".goto The Barrens,59.6,34.4",
     complete "prowlers of the barrens"
@@ -107,7 +118,7 @@ step(
 
 
 -------------------- crossroads turnin --------------------
-turnin2 "the disruption ends"
+turnin "disrupt the attacks"
 turnin "supplies for the crossroads"
 accept "lost in battle"
 turnin "the forgotten pools"
@@ -122,7 +133,7 @@ buy(60, "snapvine watermelon", "innkeeper boorand plainswind")
 step(
     "#sticky",
     ">>Finish raptor heads on the way to Boulder Lode Mine",
-    complete "chen's empty keg"
+    complete "raptor thieves"
 )
 step(
     "#sticky",

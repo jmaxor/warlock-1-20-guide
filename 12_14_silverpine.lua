@@ -78,10 +78,10 @@ turnin "border crossings"
 accept "maps and runes"
 turnin "the decrepit ferry"
 accept "rot hide clues"
-step[[
-    #sticky
-    .xp 14-3386
-]]
+--step[[
+--    #sticky
+--    .xp 14-3386
+--]]
 step(
     ".goto Silverpine Forest,56.1,45.1",
     complete "arugal's folly",
@@ -104,5 +104,5 @@ accept "Dalaran's Intentions"
 buyPots()
 turnin "Dalaran's Intentions"
 turnin "rot hide clues"
-step ".xp 14"
+--step ".xp 14"
 step ".hs >>Hearth to Razor Hill"

@@ -362,23 +362,15 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Dillinger|r
     .accept 404 --A Putrid Task
 step
-    #completewith war
-    .complete 404,1 --A Putrid Task
-    .mob Rotting Dead
-    .mob Ravaged Corpse
-    .complete 367,1 --A New Plague
-    .mob Decrepit Darkhound
-    .mob Cursed Darkhound
-    .mob Ravenous Darkhound
-    .complete 375,1 --The Chill of Death
-    .mob Greater Duskbat
-    .mob Vampiric Duskbat
-step
     .goto Tirisfal Glades,52.59,55.52
     .target Bowen Brisboise
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bowen Brisboise|r
     .train 3911 >>Train [Apprentice Tailor]
     .skill tailoring,1,1
+step
+    .complete 404,1 --A Putrid Task
+    .mob Rotting Dead
+    .mob Ravaged Corpse
 step
     .goto Tirisfal Glades,43.06,54.69
     .target Gordo
@@ -396,31 +388,55 @@ step
     #sticky
     .complete 365,1 --Fields of Grief
 step
-    #label war
     .complete 427,1 --At War With The Scarlet Crusade
     .mob Scarlet Warrior
     .goto Tirisfal Glades,32.47,47.98
 step
-    .complete 404,1 --A Putrid Task
-    .mob Rotting Dead
-    .mob Ravaged Corpse
-    .goto Tirisfal Glades,53.17,52.94
-    .complete 367,1 --A New Plague
-    .mob Decrepit Darkhound
-    .mob Cursed Darkhound
-    .mob Ravenous Darkhound
+    #completewith deaths
+    .collect 2839,1 --A Letter to Yvette
+    .use 2839 --A Letter to Yvette
+    .accept 361 --A Letter Undelivered
+step
+    .complete 362,1 --The Haunted Mills
+    .mob Devlin Agamand
+    .goto Tirisfal Glades,47.34,40.78
+step
+    .complete 354,2 --Deaths in the Family
+    .mob Nissa Agamand
+    .goto Tirisfal Glades,49.74,36.34
+step
+    .complete 354,3 --Deaths in the Family
+    .mob Thurman Agamand
+    .goto Tirisfal Glades,44,33.64
+step
+    #label deaths
+    .complete 354,1 --Deaths in the Family
+    .mob Gregor Agamand
+    .goto Tirisfal Glades,46.74,29.31
+step
+    .complete 398,1 --Wanted: Maggot Eye
+    .mob Maggot Eye
+    .goto Tirisfal Glades,58.66,30.77
+step
+    .complete 358,1 --Graverobbers
+    .mob Rot Hide Graverobber
+    .goto Tirisfal Glades,55.86,42.6
+    .complete 358,2 --Graverobbers
+    .mob Rot Hide Mongrel
+    .complete 358,3 --Graverobbers
+    .mob Rot Hide Gnoll
+    .mob Rot Hide Mongrel
+    .mob Rot Hide Graverobber
+step
+    .goto Tirisfal Glades,57.44,48.85
+    .target Junior Apothecary Holland
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    .turnin 5481 --Gordo's Task
 step
     .goto Tirisfal Glades,58.2,51.45
     .target Deathguard Dillinger
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Dillinger|r
     .turnin 404 --A Putrid Task
-    .accept 426 --The Mills Overrun
-step
-    .goto Tirisfal Glades,59.45,52.4
-    .target Apothecary Johaan
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Apothecary Johaan|r
-    .turnin 367 --A New Plague
-    .accept 368 --A New Plague
 step
     .goto Tirisfal Glades,60.59,51.76
     .target Executor Zygand
@@ -445,76 +461,11 @@ step
     .collect 4496,2
     .buy 4496,2
 step
-    .goto Tirisfal Glades,57.44,48.85
-    .target Junior Apothecary Holland
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
-    .turnin 5481 --Gordo's Task
-    .accept 5482 --Doom Weed
-step
-    .complete 358,1 --Graverobbers
-    .mob Rot Hide Graverobber
-    .goto Tirisfal Glades,55.86,42.6
-step
     #sticky
-    .complete 358,2 --Graverobbers
-    .mob Rot Hide Mongrel
-step
-    .complete 368,1 --A New Plague
-    .mob Vile Fin Puddlejumper
-    .mob Vile Fin Minor Oracle
-    .mob Vile Fin Muckdweller
-    .mob Vile Fin Shredder
-    .mob Vile Fin Tidehunter
-    .mob Vile Fin Oracle
-    .mob Vile Fin Lakestalker
-    .mob Vile Fin Shorecreeper
-    .mob Vile Fin Tidecaller
-    .goto Tirisfal Glades,63.8,30.2
-step
-    .complete 398,1 --Wanted: Maggot Eye
-    .mob Maggot Eye
-    .goto Tirisfal Glades,58.66,30.77
-step
-    #sticky
-    .collect 2839,1 --A Letter to Yvette
-    .use 2839 --A Letter to Yvette
-    .accept 361 --A Letter Undelivered
-step
-    #sticky
-    .complete 426,1 --The Mills Overrun
-    .mob Rattlecage Soldier
-    .mob Cracked Skull Soldier
-    .complete 426,2 --The Mills Overrun
-    .mob Darkeye Bonecaster
-step
-    .complete 354,1 --Deaths in the Family
-    .mob Gregor Agamand
-    .goto Tirisfal Glades,46.74,29.31
-step
-    .complete 354,3 --Deaths in the Family
-    .mob Thurman Agamand
-    .goto Tirisfal Glades,44,33.64
-step
-    .complete 354,2 --Deaths in the Family
-    .mob Nissa Agamand
-    .goto Tirisfal Glades,49.74,36.34
-step
-    .complete 362,1 --The Haunted Mills
-    .mob Devlin Agamand
-    .goto Tirisfal Glades,47.34,40.78
-step
-    .complete 358,1 --Graverobbers
-    .mob Rot Hide Graverobber
-    .goto Tirisfal Glades,55.86,42.6
-    .complete 358,3 --Graverobbers
-    .mob Rot Hide Gnoll
-    .mob Rot Hide Mongrel
-    .mob Rot Hide Graverobber
-step
-    .goto Tirisfal Glades,52.59,55.52
-    .target Bowen Brisboise
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bowen Brisboise|r
-    .train 7623 >>Train [Brown Linen Robe]
+    .complete 367,1 --A New Plague
+    .mob Decrepit Darkhound
+    .mob Cursed Darkhound
+    .mob Ravenous Darkhound
 step
     #completewith next
     .complete 374,1 --Proof of Demise
@@ -537,11 +488,18 @@ step
     .complete 370,3 --At War With The Scarlet Crusade
     .mob Scarlet Missionary
 step
+    .goto Tirisfal Glades,52.59,55.52
+    .target Bowen Brisboise
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Bowen Brisboise|r
+    .train 7623 >>Train [Brown Linen Robe]
+step
     .goto Tirisfal Glades,59.45,52.4
     .target Apothecary Johaan
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Apothecary Johaan|r
-    .turnin 368 --A New Plague
-    .accept 369 --A New Plague
+    .turnin 367 --A New Plague
+    .turnin 365 --Fields of Grief
+    .accept 407 --Fields of Grief
+    .accept 445 --Delivery to Silverpine Forest
 step
     .goto Tirisfal Glades,60.59,51.76
     .target Executor Zygand
@@ -605,11 +563,6 @@ step
     .accept 356 --Rear Guard Patrol
     .accept 360 --Return to the Magistrate
 step
-    #sticky
-    .complete 369,1 --A New Plague
-    .mob Vicious Night Web Spider
-    .goto Tirisfal Glades,86.78,52.19
-step
     .complete 356,1 --Rear Guard Patrol
     .mob Bleeding Horror
     .goto Tirisfal Glades,76.26,60.89
@@ -636,59 +589,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Linnea|r
     .turnin 356 --Rear Guard Patrol
 step
-    .goto Tirisfal Glades,61.72,52.29
-    .target Coleman Farthing
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coleman Farthing|r
-    .turnin 362 --The Haunted Mills
-    .turnin 354 --Deaths in the Family
-    .accept 355 --Speak with Sevren
-step
-    >>Skip this step if you didn't find the letter
-    .goto Tirisfal Glades,61.58,52.6
-    .target Yvette Farthing
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yvette Farthing|r
-    .turnin 361 --A Letter Undelivered
-step
-    .goto Tirisfal Glades,59.45,52.4
-    .target Apothecary Johaan
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Apothecary Johaan|r
-    .turnin 369 --A New Plague
-    .turnin 365 --Fields of Grief
-    .accept 407 --Fields of Grief
-    .accept 492 --A New Plague
-    .accept 445 --Delivery to Silverpine Forest
-step
-    .goto Tirisfal Glades,58.2,51.45
-    .target Deathguard Dillinger
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Dillinger|r
-    .turnin 426,2 --The Mills Overrun
-step
-    .goto Tirisfal Glades,57.44,48.85
-    .target Junior Apothecary Holland
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
-    .turnin 5482 --Doom Weed
-step
-    .goto Tirisfal Glades,60.59,51.76
-    .target Executor Zygand
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Executor Zygand|r
-    .turnin 371 --At War With The Scarlet Crusade
-step
-    .goto Tirisfal Glades,61.26,50.84
-    .target Magistrate Sevren
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Magistrate Sevren|r
-    .turnin 360 --Return to the Magistrate
-    .turnin 355 --Speak with Sevren
-step
-    .goto Tirisfal Glades,60.59,51.76
-    .target Executor Zygand
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Executor Zygand|r
-    .turnin 398,1 --Wanted: Maggot Eye
-step
-    .goto Tirisfal Glades,60.93,52.01
-    .target Deathguard Burgess
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Burgess|r
-    .turnin 374,3 --Proof of Demise
-step
     .goto Tirisfal Glades,61.89,52.73
     .target Gretchen Dedmar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gretchen Dedmar|r
@@ -707,10 +607,12 @@ step
     .train 6201 >>Train [Create Healthstone (Minor)]
     .train 702 >>Train [Curse of Weakness (Rank 1)]
 step
-    .goto Tirisfal Glades,61.94,51.4
-    .target Captured Mountaineer
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Captured Mountaineer|r
-    .turnin 492 --A New Plague
+    .goto Tirisfal Glades,61.72,52.29
+    .target Coleman Farthing
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coleman Farthing|r
+    .turnin 362 --The Haunted Mills
+    .turnin 354 --Deaths in the Family
+    .accept 355 --Speak with Sevren
 step
     .goto Tirisfal Glades,61.97,51.29
     .target Captured Scarlet Zealot
@@ -720,8 +622,31 @@ step
     .goto Tirisfal Glades,61.71,52.05
     .target Innkeeper Renee
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Renee|r
-    .collect 4605,35
-    .buy 4605,35
+    .collect 4605,30
+    .buy 4605,30
+step
+    >>Skip this step if you didn't find the letter
+    .goto Tirisfal Glades,61.58,52.6
+    .target Yvette Farthing
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yvette Farthing|r
+    .turnin 361 --A Letter Undelivered
+step
+    .goto Tirisfal Glades,60.93,52.01
+    .target Deathguard Burgess
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Burgess|r
+    .turnin 374,3 --Proof of Demise
+step
+    .goto Tirisfal Glades,60.59,51.76
+    .target Executor Zygand
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Executor Zygand|r
+    .turnin 371 --At War With The Scarlet Crusade
+    .turnin 398,1 --Wanted: Maggot Eye
+step
+    .goto Tirisfal Glades,61.26,50.84
+    .target Magistrate Sevren
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    .turnin 360 --Return to the Magistrate
+    .turnin 355 --Speak with Sevren
 ]])
 
 RXPGuides.RegisterGuide("Fshy's 1-20 Warlock",[[
@@ -872,9 +797,6 @@ step
     .turnin 438 --The Decrepit Ferry
     .accept 439 --Rot Hide Clues
 step
-    #sticky
-    .xp 14-3386
-step
     .goto Silverpine Forest,56.1,45.1
     .complete 423,1 --Arugal's Folly
     .mob Moonrage Glutton
@@ -933,8 +855,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .turnin 439 --Rot Hide Clues
 step
-    .xp 14
-step
     .hs >>Hearth to Razor Hill
 ]])
 
@@ -945,31 +865,6 @@ RXPGuides.RegisterGuide("Fshy's 1-20 Warlock",[[
 #next 18-20 RFC/WC
 
 
-step
-    .goto Durotar,54.37,41.29
-    .target Ophek
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ophek|r
-    .accept 1506 --Gan'rul's Summons
-step
-    .goto Durotar,54.38,41.2
-    .target Dhugru Gorelust
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dhugru Gorelust|r
-    .train 6222 >>Train [Corruption (Rank 2)]
-    .train 689 >>Train [Drain Life (Rank 1)]
-step
-    .goto Durotar,54.71,41.5
-    .target Kitha
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Kitha|r
-    .collect 16326,1
-    .buy 16326,1
-    .collect 16322,1
-    .buy 16322,1
-step
-    #sticky
-    .use 16326
-    .train 20322 >>Train [Fire Shield (Rank 1)]
-    .use 16322
-    .train 20318 >>Train [Blood Pact (Rank 2)]
 step
     .goto Durotar,50.84,43.59
     .target Takrin Pathseeker
@@ -982,6 +877,9 @@ step
     .turnin 840 --Conscript of the Horde
     .accept 842 --Crossroads Conscription
 step
+    #sticky
+    .xp 14-2180 >>Grind to 2180 xp from 14 on the way to XR
+step
     .goto The Barrens,52.62,29.84
     .target Zargh
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Zargh|r
@@ -991,11 +889,6 @@ step
     .target Gazrog
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 --Raptor Thieves
-step
-    .goto The Barrens,51.5,30.34
-    .target Devrak
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Devrak|r
-    .turnin 6365 --Meats to Orgrimmar
 step
     .goto The Barrens,51.5,30.87
     .target Thork
@@ -1014,37 +907,62 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tonga Runetotem|r
     .accept 870 --The Forgotten Pools
 step
+    .goto The Barrens,51.5,30.34
+    .target Devrak
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Devrak|r
+    .turnin 6365 --Meats to Orgrimmar
+    .accept 6384 --Ride to Orgrimmar
+    .fly Orgrimmar
+step
+    .goto Orgrimmar,54.1,68.41
+    .target Innkeeper Gryshka
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .turnin 6384 --Ride to Orgrimmar
+    .accept 6385 --Doras the Wind Rider Master
+step
+    .goto Orgrimmar,49.47,50.59
+    .target Neeru Fireblade
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin 829 --Neeru Fireblade
+step
+    .goto Orgrimmar,48.62,46.95
+    .target Mirket
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mirket|r
+    .train 6222 >>Train [Corruption (Rank 2)]
+    .train 689 >>Train [Drain Life (Rank 1)]
+step
+    .goto Orgrimmar,47.52,46.72
+    .target Kurgul
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Kurgul|r
+    .collect 16326,1
+    .buy 16326,1
+    .collect 16322,1
+    .buy 16322,1
+step
+    #sticky
+    .use 16326
+    .train 20322 >>Train [Fire Shield (Rank 1)]
+    .use 16322
+    .train 20318 >>Train [Blood Pact (Rank 2)]
+step
+    .goto Orgrimmar,45.12,63.89
+    .target Doras
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Doras|r
+    .turnin 6385 --Doras the Wind Rider Master
+    .accept 6386 --Return to the Crossroads.
+    .fly Crossroads
+step
     .goto The Barrens,52.1,30.4
     .complete 844,1 --Plainstrider Menace
     .mob Greater Plainstrider
     .mob Ornery Plainstrider
     .mob Fleeting Plainstrider
 step
-    #sticky
-    .goto The Barrens,55.7,27.3
-    .collect 4926,1 --Chen's Empty Keg
-    .use 4926 --Chen's Empty Keg
-    .accept 819 --Chen's Empty Keg
-step
-    .complete 871,1 --Disrupt the Attacks
-    .mob Razormane Water Seeker
-    .goto The Barrens,54.8,26.15
-    .complete 871,2 --Disrupt the Attacks
-    .mob Razormane Thornweaver
-    .complete 871,3 --Disrupt the Attacks
-    .mob Razormane Hunter
-step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .turnin 844 --Plainstrider Menace
     .accept 845 --The Zhevra
-step
-    .goto The Barrens,51.5,30.87
-    .target Thork
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
-    .turnin 871 --Disrupt the Attacks
-    .accept 872 --The Disruption Ends
 step
     .goto The Barrens,51.44,30.15
     .target Apothecary Helbrim
@@ -1091,17 +1009,27 @@ step
     .buy 4538,40
     .home >>Set your hearth to the crossroads
 step
+    .goto The Barrens,52.62,29.84
+    .target Zargh
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Zargh|r
+    .turnin 6386 --Return to the Crossroads.
+step
     #sticky
+    .goto The Barrens,55.7,27.3
+    .collect 4926,1 --Chen's Empty Keg
+    .use 4926 --Chen's Empty Keg
+    .accept 819 --Chen's Empty Keg
+step
+    .complete 871,1 --Disrupt the Attacks
+    .mob Razormane Water Seeker
+    .goto The Barrens,54.8,26.15
+    .complete 871,2 --Disrupt the Attacks
+    .mob Razormane Thornweaver
+    .complete 871,3 --Disrupt the Attacks
+    .mob Razormane Hunter
+step
     .complete 5041,1 --Supplies for the Crossroads
     .goto The Barrens,58.96,25.78
-step
-    .complete 872,1 --The Disruption Ends
-    .mob Razormane Geomancer
-    .complete 872,2 --The Disruption Ends
-    .mob Razormane Defender
-    .complete 872,3 --The Disruption Ends
-    .mob Kreenig Snarlsnout
-    .goto The Barrens,58.52,27.04
 step
     .goto The Barrens,59.6,34.4
     .complete 903,1 --Prowlers of the Barrens
@@ -1150,7 +1078,7 @@ step
     .goto The Barrens,51.5,30.87
     .target Thork
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
-    .turnin 872,2 --The Disruption Ends
+    .turnin 871 --Disrupt the Attacks
     .turnin 5041 --Supplies for the Crossroads
 step
     .goto The Barrens,51.95,31.58
@@ -1180,14 +1108,12 @@ step
 step
     #sticky
     >>Finish raptor heads on the way to Boulder Lode Mine
-    .complete 821,1 --Chen's Empty Keg
-    .mob Savannah Patriarch
-    .mob Savannah Highmane
-    .mob Savannah Huntress
-    .mob Savannah Matriarch
-    .mob Savannah Prowler
-    .mob Humar the Pridelord
-    .mob Dishu
+    .complete 869,1 --Raptor Thieves
+    .mob Sunscale Lashtail
+    .mob Sunscale Screecher
+    .mob Sunscale Scytheclaw
+    .mob Ishamuhale
+    .mob Takk the Leaper
 step
     #sticky
     >>Finish Lion Tusks before doing samophlange
@@ -1485,11 +1411,6 @@ step
     .collect 5209,1
     .buy 5209,1
 step
-    .goto Orgrimmar,48.25,45.28
-    .target Gan'rul Bloodeye
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gan'rul Bloodeye|r
-    .turnin 1506 --Gan'rul's Summons
-step
     .goto Orgrimmar,47.98,45.93
     .target Grol'dar
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Grol'dar|r
@@ -1509,11 +1430,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Kor'jus|r
     .collect 4606,20
     .buy 4606,20
-step
-    .goto Orgrimmar,49.47,50.59
-    .target Neeru Fireblade
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .turnin 829 --Neeru Fireblade
 step
     .goto Orgrimmar,52.7,48.7
     .subzone 2437 >>Enter Ragefire Chasm
