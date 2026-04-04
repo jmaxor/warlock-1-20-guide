@@ -10,11 +10,11 @@ step[[
 -------------------- xr accept --------------------
 accept "meats to orgrimmar"
 accept "raptor thieves"
-accept "disrupt the attacks"
-accept "supplies for the crossroads"
 turnin "crossroads conscription"
 accept "plainstrider menace"
 accept "the forgotten pools"
+accept "disrupt the attacks"
+accept "supplies for the crossroads"
 turnin "meats to orgrimmar"
 accept "ride to orgrimmar"
 

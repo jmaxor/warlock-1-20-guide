@@ -153,24 +153,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Furl Scornbrow|r
     .accept 791 --Carry Your Weight
 step
-    .goto Durotar,51.81,40.88
-    .target Krunn
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Krunn|r
-    .train 2581 >>Train [Apprentice Miner]
-    .skill mining,1,1
-step
-    .goto Durotar,51.9,41.14
-    .target Wuark
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wuark|r
-    .collect 2901,1
-    .buy 2901,1
-step
-    .goto Durotar,52.03,40.72
-    .target Dwukk
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Dwukk|r
-    .train 2020 >>Train [Apprentice Blacksmith]
-    .skill blacksmithing,1,1
-step
     .hs >>Hearth back to the valley of trials
 step
     #sticky
@@ -525,6 +507,19 @@ step
     .collect 4470,1
     .buy 4470,1
 step
+    >>Skip this step if you didn't find the letter
+    .goto Tirisfal Glades,61.58,52.6
+    .target Yvette Farthing
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yvette Farthing|r
+    .turnin 361 --A Letter Undelivered
+step
+    .goto Tirisfal Glades,61.72,52.29
+    .target Coleman Farthing
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coleman Farthing|r
+    .turnin 362 --The Haunted Mills
+    .turnin 354 --Deaths in the Family
+    .accept 355 --Speak with Sevren
+step
     .goto Tirisfal Glades,61.59,52.4
     .target Rupert Boch
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Rupert Boch|r
@@ -607,13 +602,6 @@ step
     .train 6201 >>Train [Create Healthstone (Minor)]
     .train 702 >>Train [Curse of Weakness (Rank 1)]
 step
-    .goto Tirisfal Glades,61.72,52.29
-    .target Coleman Farthing
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coleman Farthing|r
-    .turnin 362 --The Haunted Mills
-    .turnin 354 --Deaths in the Family
-    .accept 355 --Speak with Sevren
-step
     .goto Tirisfal Glades,61.97,51.29
     .target Captured Scarlet Zealot
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Captured Scarlet Zealot|r
@@ -624,12 +612,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Renee|r
     .collect 4605,30
     .buy 4605,30
-step
-    >>Skip this step if you didn't find the letter
-    .goto Tirisfal Glades,61.58,52.6
-    .target Yvette Farthing
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Yvette Farthing|r
-    .turnin 361 --A Letter Undelivered
 step
     .goto Tirisfal Glades,60.93,52.01
     .target Deathguard Burgess
@@ -890,12 +872,6 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 --Raptor Thieves
 step
-    .goto The Barrens,51.5,30.87
-    .target Thork
-    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
-    .accept 871 --Disrupt the Attacks
-    .accept 5041 --Supplies for the Crossroads
-step
     .goto The Barrens,52.23,31.01
     .target Sergra Darkthorn
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -906,6 +882,12 @@ step
     .target Tonga Runetotem
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tonga Runetotem|r
     .accept 870 --The Forgotten Pools
+step
+    .goto The Barrens,51.5,30.87
+    .target Thork
+    >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thork|r
+    .accept 871 --Disrupt the Attacks
+    .accept 5041 --Supplies for the Crossroads
 step
     .goto The Barrens,51.5,30.34
     .target Devrak

@@ -85,6 +85,13 @@ turnin2 "graverobbers"
 accept "forsaken duties"
 buy(1, "copper rod", "abigail shiel")
 buy(1, "simple wood", "mrs. winters")
+step(
+    ">>Skip this step if you didn't find the letter",
+    turnin "a letter undelivered"
+)
+turnin "the haunted mills"
+turnin "deaths in the family"
+accept "speak with sevren"
 train("demon skin", "rupert boch", 2)
 train("immolate", "rupert boch", 2)
 buy(10, "Red-speckled Mushroom", "Innkeeper Renee")
@@ -125,15 +132,8 @@ buy(1, "grimoire of phase shift", "gina lang")
 train("drain soul", "rupert boch")
 train("create healthstone (minor)", "rupert boch")
 train("curse of weakness", "rupert boch")
-turnin "the haunted mills"
-turnin "deaths in the family"
-accept "speak with sevren"
 turnin "fields of grief"
 buy(30, "Red-speckled Mushroom", "Innkeeper Renee")
-step(
-    ">>Skip this step if you didn't find the letter",
-    turnin "a letter undelivered"
-)
 turnin3 "proof of demise"
 turnin "at war with the scarlet crusade"
 turnin1 "wanted: maggot eye"

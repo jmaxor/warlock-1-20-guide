@@ -86,15 +86,15 @@ accept "vanquish the betrayers"
 buy(10, "refreshing spring water", "grimtak")
 buy(10, "tough jerky", "grimtak")
 accept "carry your weight"
-step(
-    train("apprentice miner", "krunn"),
-    ".skill mining,1,1"
-)
-buy(1, "mining pick", "wuark")
-step(
-    train("apprentice blacksmith", "dwukk"),
-    ".skill blacksmithing,1,1"
-)
+--step(
+--    train("apprentice miner", "krunn"),
+--    ".skill mining,1,1"
+--)
+--buy(1, "mining pick", "wuark")
+--step(
+--    train("apprentice blacksmith", "dwukk"),
+--    ".skill blacksmithing,1,1"
+--)
 step ".hs >>Hearth back to the valley of trials"
 step[[
     #sticky
